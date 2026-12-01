@@ -35,7 +35,7 @@ Bevy C# [Behavior] on a struct are component & systems, generated at compile or 
 Libraries the engines take as git submodules, so one solution serves both.
 
 - [3DEngine.RadianceCascades](https://github.com/EggyStudio/3DEngine.RadianceCascades) - Radiance cascades over a distance field, the CPU side and the Slang kernels an engine binds
-- [3DEngine.Sky](https://github.com/EggyStudio/3DEngine.Sky) - A physically based sky for any engine, a spectral atmosphere with the sun, the moon and the night in physical units, the sky's clock and the weather
+- [3DEngine.Atmosphere](https://github.com/EggyStudio/3DEngine.Atmosphere) - A physically based sky for any engine, a spectral atmosphere with the sun, the moon and the night in physical units, the sky's clock and the weather
 - [3DEngine.Materials](https://github.com/EggyStudio/3DEngine.Materials) - A material's description, its pictures and their BC7 encoding, and a lit surface's response, in glTF 2.0's terms
 - [3DEngine.Levels](https://github.com/EggyStudio/3DEngine.Levels) - Levels in the Valve 220 map format, brushes to meshes, collision and cells, with lights, movers, triggers and TrenchBroom's files
 - [3DEngine.Modeling](https://github.com/EggyStudio/3DEngine.Modeling) - An edit mesh shaped by operations through a selection, with recipes, commands and glTF
@@ -64,6 +64,7 @@ A modular package ecosystem for Unity 6 and HDRP, production-ready building bloc
 
 2. Install modules from the Tools menu, under UnityEssentials and Install & Update. Select single modules or install all, and run it again at any time to update.
 
-## Linux
+## Desktop tools
 
+- [MD2PDF](https://github.com/EggyStudio/MD2PDF) - An Obsidian plugin that turns a note into a paginated PDF
 - [02Gnome](https://github.com/EggyStudio/02Gnome) - Configure and customize your GNOME environment in one command
