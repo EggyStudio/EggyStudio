@@ -41,6 +41,7 @@ Libraries the engines take as git submodules, so one solution serves both.
 - [3DEngine.Modeling](https://github.com/EggyStudio/3DEngine.Modeling) - An edit mesh shaped by operations through a selection, with recipes, commands and glTF
 - [3DEngine.Landscape](https://github.com/EggyStudio/3DEngine.Landscape) - A heightfield shaped by stamps, masks and erosion, with tiles, a splat map and placement
 - [3DEngine.Vegetation](https://github.com/EggyStudio/3DEngine.Vegetation) - Trees and grass grown from a species and a seed, with their leaves, stems and texture sets
+- [3DEngine.Acoustics](https://github.com/EggyStudio/3DEngine.Acoustics) - How a sound reaches a listener, blocked by a wall, muffled through it, bent round a corner and carried on by the room, with the sounds of struck and rubbed bodies
 - [3DEngine.Diagnostics](https://github.com/EggyStudio/3DEngine.Diagnostics) - The console, the settings an engine and a game register, the settings panel and the overlay, for any engine that binds it
 - [3DEngine.Tools](https://github.com/EggyStudio/3DEngine.Tools) - The scripts, checks and document sources the repositories share, the sheets and charts among them
 
