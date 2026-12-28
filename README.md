@@ -64,6 +64,10 @@ A modular package ecosystem for Unity 6 and HDRP, production-ready building bloc
 
 2. Install modules from the Tools menu, under UnityEssentials and Install & Update. Select single modules or install all, and run it again at any time to update.
 
+## Templates
+
+- [Android.Template](https://github.com/EggyStudio/Android.Template) - A small template for Android apps in TypeScript, with a design guide, light and OLED black, a home screen widget and an APK built by GitHub
+
 ## Desktop tools
 
 - [MD2PDF](https://github.com/EggyStudio/MD2PDF) - An Obsidian plugin that turns a note into a paginated PDF
