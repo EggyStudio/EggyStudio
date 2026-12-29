@@ -72,4 +72,5 @@ A modular package ecosystem for Unity 6 and HDRP, production-ready building bloc
 ## Desktop tools
 
 - [MD2PDF](https://github.com/EggyStudio/MD2PDF) - An Obsidian plugin that turns a note into a paginated PDF
+- [Vault2Git](https://github.com/EggyStudio/Vault2Git) - An Obsidian plugin that syncs a vault with a GitHub repository, on mobile and desktop
 - [02Gnome](https://github.com/EggyStudio/02Gnome) - Configure and customize your GNOME environment in one command
